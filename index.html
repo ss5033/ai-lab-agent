@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Universal Lab Assistant</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+
+        .container {
+            background: white;
+            color: black;
+            padding: 30px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 400px;
+            margin: auto;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            margin-bottom: 5px;
+        }
+
+        select, input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            width: 100%;
+            border: none;
+            border-radius: 8px;
+            background-color: #667eea;
+            color: white;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #5a67d8;
+        }
+
+        .response {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Universal Lab Assistant 🤖</h1>
+    <p>Multi-Domain AI Learning Agent</p>
+
+    <div class="container">
+
+        <form method="POST">
+
+            <label>Select Domain:</label>
+
+            <select name="domain">
+                <option value="electronics">Electronics Lab</option>
+                <option value="programming">Programming Lab</option>
+                <option value="mechanical">Mechanical Lab</option>
+            </select>
+
+            <input type="text" name="user_input" placeholder="Enter your problem">
+
+            <button type="submit">Get Solution</button>
+
+        </form>
+
+        <div class="response">
+            {{ response }}
+        </div>
+
+    </div>
+
+</body>
+</html>
